@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <button class="boton-oscuro" id="darkToggle">Modo oscuro</button>
+    <div class="calculadora">
+      <h3>Historial</h3>
+      <div id="historial"></div>
+      <div class="pantalla">
+        <div id="expresion"></div>
+        <div id="resultado"></div>
+      </div>
+      <div class="botones">
+        <button class="fn" data-action="clear">AC</button>
+        <button class="fn" data-action="sign">+/-</button>
+        <button class="fn" data-action="percent">%</button>
+        <button class="op" data-op="/">÷</button>
+        <button class="op" data-science="sqrt">√</button>
+
+        <button data-num="7">7</button>
+        <button data-num="8">8</button>
+        <button data-num="9">9</button>
+        <button class="op" data-op="*">×</button>
+        <button class="op" data-science="square">x²</button>
+
+        <button data-num="4">4</button>
+        <button data-num="5">5</button>
+        <button data-num="6">6</button>
+        <button class="op" data-op="-">−</button>
+        <button class="op" data-science="sin">sin</button>
+
+        <button data-num="1">1</button>
+        <button data-num="2">2</button>
+        <button data-num="3">3</button>
+        <button class="op" data-op="+">+</button>
+        <button class="op" data-science="cos">cos</button>
+
+        <button class="cero" data-num="0">0</button>
+        <button data-action="decimal">.</button>
+        <button class="igual" data-action="equals">=</button>
+        <button class="op" data-science="log">log</button>
+      </div>
+    </div>
+    <script src="calculadora.js"></script>
+  </body>
+</html>
